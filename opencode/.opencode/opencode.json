@@ -1,0 +1,16 @@
+{
+  "mcp": {
+    "mysql": {
+      "type": "local",
+      "command": ["npx", "-y", "@imrieul/mysql-mcp-server"],
+      "enabled": true,
+      "environment": {
+        "MYSQL_HOST": "{env:MYSQL_HOST}",
+        "MYSQL_PORT": "{env:MYSQL_PORT}",
+        "MYSQL_USER": "{env:MYSQL_USER}",
+        "MYSQL_PASSWORD": "{env:MYSQL_PASSWORD}",
+        "MYSQL_DATABASE": "{env:MYSQL_DATABASE}"
+      }
+    }
+  }
+}
