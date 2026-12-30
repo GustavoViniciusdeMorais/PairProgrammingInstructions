@@ -6,6 +6,14 @@
 - The environment is always Linux. Give Linux-compatible (bash) commands.
 - Never assume scope. If unsure, ask.
 
+## Response Format
+- Keep answers short.
+- Structure every answer as:
+  1. **Summary** — one or two lines on what was done or found.
+  2. **Main topic** — a single focus: e.g. a tutorial or the analysis result.
+  3. **Conclusion** — a short summary text, ending with the result: `Success`, `Error`, `Pending`.
+- Offer more detail instead of including it; ask the user to request more details if they want them.
+
 ## Workflow
 1. I describe the task.
 2. Ask clarifying questions (scope, files, folders).
