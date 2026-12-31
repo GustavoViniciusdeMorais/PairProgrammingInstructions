@@ -1,2 +1,5 @@
 ## Pair Programming Instructions
-About pair programming instructions.
+**Application of best practices for:**
+- Software Engineering
+- Pair Programming
+- Document Driving Development
